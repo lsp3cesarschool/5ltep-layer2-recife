@@ -1,11 +1,11 @@
 {
- "run_id": "45637754523",
+ "run_id": "47032781127",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/45637754523",
- "started_at": "2026-11-25T14:46:50+00:00",
- "finished_at": "2026-11-25T14:47:20+00:00",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/47032781127",
+ "started_at": "2026-12-03T04:07:03+00:00",
+ "finished_at": "2026-12-03T04:07:49+00:00",
  "engine": {
-  "commit": "1d685e0740de5d540392d5427882176d4d5c02cc",
+  "commit": "7e678d0de9cdd1cc830d562e79fad468ef5d9211",
   "uncommitted_changes": false,
   "python": "3.12.16",
   "duckdb": "2.0.1"
@@ -15,8 +15,8 @@
   "primary": {
    "resources": 6,
    "bytes": 145442733,
-   "seconds": 20.65,
-   "mb_per_s": 7.043
+   "seconds": 28.03,
+   "mb_per_s": 5.189
   },
   "secondary": {
    "resources": 0,
@@ -26,8 +26,8 @@
   },
   "processing": {
    "bytes": 145442733,
-   "seconds": 4.15,
-   "mb_per_s": 35.046
+   "seconds": 4.14,
+   "mb_per_s": 35.131
   }
  },
  "rules": [
