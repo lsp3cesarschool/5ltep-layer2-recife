@@ -1,7 +1,7 @@
 {
- "run_id": "47032781127",
+ "run_id": "48371019137",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/47032781127",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/48371019137",
  "id": "licence-issued-before-request",
  "rule_version": "0.1.0",
  "origin": "expert",
@@ -30,16 +30,16 @@
  "status": "evaluated",
  "reason_code": null,
  "reason": null,
- "evaluated_at": "2026-12-03T04:07:47+00:00",
- "total": 54573,
+ "evaluated_at": "2026-12-09T18:13:29+00:00",
+ "total": 54877,
  "counts": {
-  "match": 20277,
+  "match": 20377,
   "mismatch": 16,
   "key_not_found": 0,
   "missing_value": 0,
   "invalid_value": 0,
   "ambiguous_key": 0,
-  "out_of_scope": 34280
+  "out_of_scope": 34484
  },
  "signals": 16,
  "signals_by_outcome": {
@@ -54,16 +54,16 @@
   "recife_licencas": {
    "resource": "dados.recife.pe.gov.br › licenciamento-ambiental › Licenciamento Ambiental",
    "fetch_status": "ok",
-   "sha256": "aa1d45e1fdf0007d0f33913945ce8179c98590a0be5adedb2faa5f98c2cd637b",
+   "sha256": "d1c6340ba3876779c68d66111de7e4536d3827c99a620bb92a463f76f99eb583",
    "url": "https://dados.recife.pe.gov.br:443/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82/resource/982d6c85-906a-4ea8-90e0-31f55eac63f9/download/licenciamento_ambiental.csv",
    "file": "licenciamento_ambiental.csv",
    "files": null,
    "archive_members": null,
-   "records": 54573,
+   "records": 54877,
    "members": [
     {
      "name": "licenciamento_ambiental.csv",
-     "records": 54573
+     "records": 54877
     }
    ]
   }

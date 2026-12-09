@@ -1,10 +1,10 @@
 {
  "layer": 2,
- "run_id": "47032781127",
+ "run_id": "48371019137",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/47032781127",
- "generated_at": "2026-12-03T04:07:49+00:00",
- "started_at": "2026-12-03T04:07:03+00:00",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/48371019137",
+ "generated_at": "2026-12-09T18:13:31+00:00",
+ "started_at": "2026-12-09T18:13:02+00:00",
  "totals": {
   "rules": 12,
   "evaluated": 12,
@@ -12,7 +12,7 @@
   "sources": 6,
   "sources_ok": 6,
   "signals": 118,
-  "checks": 950129,
+  "checks": 950596,
   "l2_rate": 0.999876
  },
  "rules": [
@@ -55,7 +55,7 @@
    "status": "evaluated",
    "reason_code": null,
    "reason": null,
-   "evaluated_at": "2026-12-03T04:07:45+00:00",
+   "evaluated_at": "2026-12-09T18:13:29+00:00",
    "total": 13390,
    "counts": {
     "match": 11835,
@@ -119,7 +119,7 @@
    "status": "evaluated",
    "reason_code": null,
    "reason": null,
-   "evaluated_at": "2026-12-03T04:07:46+00:00",
+   "evaluated_at": "2026-12-09T18:13:29+00:00",
    "total": 13390,
    "counts": {
     "match": 13390,
@@ -179,7 +179,7 @@
    "status": "evaluated",
    "reason_code": null,
    "reason": null,
-   "evaluated_at": "2026-12-03T04:07:46+00:00",
+   "evaluated_at": "2026-12-09T18:13:29+00:00",
    "total": 7912,
    "counts": {
     "match": 7899,
@@ -239,7 +239,7 @@
    "status": "evaluated",
    "reason_code": null,
    "reason": null,
-   "evaluated_at": "2026-12-03T04:07:46+00:00",
+   "evaluated_at": "2026-12-09T18:13:29+00:00",
    "total": 22641,
    "counts": {
     "match": 22412,
@@ -299,7 +299,7 @@
    "status": "evaluated",
    "reason_code": null,
    "reason": null,
-   "evaluated_at": "2026-12-03T04:07:46+00:00",
+   "evaluated_at": "2026-12-09T18:13:29+00:00",
    "total": 22641,
    "counts": {
     "match": 22611,
@@ -359,16 +359,16 @@
    "status": "evaluated",
    "reason_code": null,
    "reason": null,
-   "evaluated_at": "2026-12-03T04:07:47+00:00",
-   "total": 54573,
+   "evaluated_at": "2026-12-09T18:13:29+00:00",
+   "total": 54877,
    "counts": {
-    "match": 47300,
+    "match": 47567,
     "mismatch": 0,
     "key_not_found": 0,
     "missing_value": 0,
     "invalid_value": 0,
     "ambiguous_key": 0,
-    "out_of_scope": 7273
+    "out_of_scope": 7310
    },
    "signals": 0,
    "signals_by_outcome": {
@@ -419,16 +419,16 @@
    "status": "evaluated",
    "reason_code": null,
    "reason": null,
-   "evaluated_at": "2026-12-03T04:07:47+00:00",
-   "total": 54573,
+   "evaluated_at": "2026-12-09T18:13:29+00:00",
+   "total": 54877,
    "counts": {
-    "match": 20277,
+    "match": 20377,
     "mismatch": 16,
     "key_not_found": 0,
     "missing_value": 0,
     "invalid_value": 0,
     "ambiguous_key": 0,
-    "out_of_scope": 34280
+    "out_of_scope": 34484
    },
    "signals": 16,
    "signals_by_outcome": {
@@ -479,16 +479,16 @@
    "status": "evaluated",
    "reason_code": null,
    "reason": null,
-   "evaluated_at": "2026-12-03T04:07:47+00:00",
-   "total": 54573,
+   "evaluated_at": "2026-12-09T18:13:29+00:00",
+   "total": 54877,
    "counts": {
-    "match": 20293,
+    "match": 20393,
     "mismatch": 0,
     "key_not_found": 0,
     "missing_value": 0,
     "invalid_value": 0,
     "ambiguous_key": 0,
-    "out_of_scope": 34280
+    "out_of_scope": 34484
    },
    "signals": 0,
    "signals_by_outcome": {
@@ -540,7 +540,7 @@
    "status": "evaluated",
    "reason_code": null,
    "reason": null,
-   "evaluated_at": "2026-12-03T04:07:47+00:00",
+   "evaluated_at": "2026-12-09T18:13:30+00:00",
    "total": 12016,
    "counts": {
     "match": 10842,
@@ -600,7 +600,7 @@
    "status": "evaluated",
    "reason_code": null,
    "reason": null,
-   "evaluated_at": "2026-12-03T04:07:47+00:00",
+   "evaluated_at": "2026-12-09T18:13:30+00:00",
    "total": 12016,
    "counts": {
     "match": 10897,
@@ -660,7 +660,7 @@
    "status": "evaluated",
    "reason_code": null,
    "reason": null,
-   "evaluated_at": "2026-12-03T04:07:49+00:00",
+   "evaluated_at": "2026-12-09T18:13:31+00:00",
    "total": 381128,
    "counts": {
     "match": 381128,
@@ -720,7 +720,7 @@
    "status": "evaluated",
    "reason_code": null,
    "reason": null,
-   "evaluated_at": "2026-12-03T04:07:49+00:00",
+   "evaluated_at": "2026-12-09T18:13:31+00:00",
    "total": 381128,
    "counts": {
     "match": 381127,
@@ -758,7 +758,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 2.36
+    "seconds": 1.0
    },
    "dataset": {
     "title": "Contratos , Aditivos e Apostilamentos",
@@ -784,8 +784,8 @@
     "served_by": "ckan-storage-download.app.emprel.gov.br",
     "bytes": 5984530,
     "sha256": "c879c54a5f5ae297e9d33b693b3447a0fa89255ecba702d0a7f604ab01258550",
-    "seconds": 3.02,
-    "mb_per_s": 1.979
+    "seconds": 3.81,
+    "mb_per_s": 1.57
    },
    "files": [
     {
@@ -838,8 +838,8 @@
     "served_by": "ckan-storage-download.app.emprel.gov.br",
     "bytes": 3675647,
     "sha256": "c129b37e30ed4eebe052bdf5789c7dbbba8ef23e464dbc7545dd4fd907b07a44",
-    "seconds": 1.36,
-    "mb_per_s": 2.706
+    "seconds": 1.1,
+    "mb_per_s": 3.342
    },
    "files": [
     {
@@ -866,7 +866,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.9
+    "seconds": 0.68
    },
    "dataset": {
     "title": "Casos de Dengue, Zika e Chikungunya",
@@ -888,8 +888,8 @@
    "download": {
     "http_status": 200,
     "bytes": 13170277,
-    "seconds": 4.18,
-    "mb_per_s": 3.151,
+    "seconds": 3.62,
+    "mb_per_s": 3.64,
     "sha256": "c4f13306bac360eeea5c41014b8e477b6e56e104633c7e97555ff16e0d65b9cf",
     "sha256_note": "SHA-256 dos SHA-256 de cada arquivo, na ordem dos nomes"
    },
@@ -933,23 +933,23 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 9.64
+    "seconds": 0.29
    },
    "dataset": {
     "title": "Licenciamento Ambiental",
     "organization": "Secretaria de Desenvolvimento Urbano e Licenciamento - SEDUL",
-    "license": "Licença Aberta para Bases de Dados (ODbL) do Open Data Commons",
+    "license": "Open Data Commons Open Database License (ODbL)",
     "license_id": "odc-odbl",
     "license_url": "http://www.opendefinition.org/licenses/odc-odbl",
-    "metadata_modified": "2026-11-19T13:34:11.538464"
+    "metadata_modified": "2026-12-07T15:30:26.318809"
    },
    "resource": {
     "id": "982d6c85-906a-4ea8-90e0-31f55eac63f9",
     "url": "https://dados.recife.pe.gov.br:443/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82/resource/982d6c85-906a-4ea8-90e0-31f55eac63f9/download/licenciamento_ambiental.csv",
     "name": "Licenciamento Ambiental",
-    "metadata_modified": "2026-11-19T13:34:11.548362",
-    "last_modified": "2026-11-19T13:34:11.526879",
-    "size_declared": 36400838
+    "metadata_modified": "2026-12-04T14:44:23.851676",
+    "last_modified": "2026-12-04T14:44:23.827574",
+    "size_declared": 36604206
    },
    "download": {
     "http_status": 200,
@@ -957,18 +957,18 @@
     "last_modified": null,
     "content_type": "application/octet-stream",
     "served_by": "ckan-storage-download.app.emprel.gov.br",
-    "bytes": 36400838,
-    "sha256": "aa1d45e1fdf0007d0f33913945ce8179c98590a0be5adedb2faa5f98c2cd637b",
-    "seconds": 9.61,
-    "mb_per_s": 3.788
+    "bytes": 36604206,
+    "sha256": "d1c6340ba3876779c68d66111de7e4536d3827c99a620bb92a463f76f99eb583",
+    "seconds": 3.21,
+    "mb_per_s": 11.393
    },
    "files": [
     {
      "file": "licenciamento_ambiental.csv",
      "url": "https://dados.recife.pe.gov.br:443/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82/resource/982d6c85-906a-4ea8-90e0-31f55eac63f9/download/licenciamento_ambiental.csv",
      "resource_id": "982d6c85-906a-4ea8-90e0-31f55eac63f9",
-     "bytes": 36400838,
-     "sha256": "aa1d45e1fdf0007d0f33913945ce8179c98590a0be5adedb2faa5f98c2cd637b"
+     "bytes": 36604206,
+     "sha256": "d1c6340ba3876779c68d66111de7e4536d3827c99a620bb92a463f76f99eb583"
     }
    ]
   },
@@ -987,7 +987,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.44
+    "seconds": 0.45
    },
    "dataset": {
     "title": "Chamados de Sinistros (Acidentes) de Trânsito com e sem vitimas 2015 a 2024",
@@ -1009,8 +1009,8 @@
    "download": {
     "http_status": 200,
     "bytes": 3657092,
-    "seconds": 3.01,
-    "mb_per_s": 1.215,
+    "seconds": 2.69,
+    "mb_per_s": 1.359,
     "sha256": "8c8be0bfbf23f0acb07cc1feef7e604c0823839417f80a3a9b1dd39d87382a79",
     "sha256_note": "SHA-256 dos SHA-256 de cada arquivo, na ordem dos nomes"
    },
@@ -1053,7 +1053,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.25
+    "seconds": 0.26
    },
    "dataset": {
     "title": "Pesagem de Coletas de Resíduos",
@@ -1075,8 +1075,8 @@
    "download": {
     "http_status": 200,
     "bytes": 82554349,
-    "seconds": 6.85,
-    "mb_per_s": 12.056,
+    "seconds": 8.51,
+    "mb_per_s": 9.695,
     "sha256": "da2caeea7ab9dc71d2fb44144868be8fca37a32dd2db3c1f7c767972f5216095",
     "sha256_note": "SHA-256 dos SHA-256 de cada arquivo, na ordem dos nomes"
    },
@@ -1106,7 +1106,7 @@
   }
  ],
  "engine": {
-  "commit": "7e678d0de9cdd1cc830d562e79fad468ef5d9211",
+  "commit": "abc3adf9617cf4b6ed74480b4fe0fd1c703336b9",
   "uncommitted_changes": false,
   "python": "3.12.16",
   "duckdb": "2.0.1"
@@ -1189,9 +1189,9 @@
  "download_speed": {
   "primary": {
    "resources": 6,
-   "bytes": 145442733,
-   "seconds": 28.03,
-   "mb_per_s": 5.189
+   "bytes": 145646101,
+   "seconds": 22.94,
+   "mb_per_s": 6.349
   },
   "secondary": {
    "resources": 0,
@@ -1200,15 +1200,15 @@
    "mb_per_s": null
   },
   "processing": {
-   "bytes": 145442733,
-   "seconds": 4.14,
-   "mb_per_s": 35.131
+   "bytes": 145646101,
+   "seconds": 3.0,
+   "mb_per_s": 48.549
   }
  },
  "timings": {
-  "download_s": 41.88,
-  "processing_s": 4.14,
-  "bytes_processed": 145442733,
+  "download_s": 25.9,
+  "processing_s": 3.0,
+  "bytes_processed": 145646101,
   "outputs_s": 0.02
  },
  "portal": {
@@ -3925,6 +3925,214 @@
     "download_s": 41.88,
     "processing_s": 4.14,
     "bytes_processed": 145442733,
+    "outputs_s": 0.02
+   }
+  },
+  {
+   "run_id": "48371019137",
+   "environment": "github-actions",
+   "at": "2026-12-09T18:13:31+00:00",
+   "rules": {
+    "amendment-end-before-start": {
+     "status": "evaluated",
+     "reason_code": null,
+     "total": 13390,
+     "counts": {
+      "match": 11835,
+      "mismatch": 40,
+      "key_not_found": 0,
+      "missing_value": 0,
+      "invalid_value": 0,
+      "ambiguous_key": 0,
+      "out_of_scope": 1515
+     }
+    },
+    "amendment-without-contract": {
+     "status": "evaluated",
+     "reason_code": null,
+     "total": 13390,
+     "counts": {
+      "match": 13390,
+      "mismatch": 0,
+      "key_not_found": 0,
+      "missing_value": 0,
+      "invalid_value": 0,
+      "ambiguous_key": 0,
+      "out_of_scope": 0
+     }
+    },
+    "contract-end-before-start": {
+     "status": "evaluated",
+     "reason_code": null,
+     "total": 7912,
+     "counts": {
+      "match": 7899,
+      "mismatch": 6,
+      "key_not_found": 0,
+      "missing_value": 0,
+      "invalid_value": 0,
+      "ambiguous_key": 0,
+      "out_of_scope": 7
+     }
+    },
+    "dengue-birth-after-notification": {
+     "status": "evaluated",
+     "reason_code": null,
+     "total": 22641,
+     "counts": {
+      "match": 22412,
+      "mismatch": 0,
+      "key_not_found": 0,
+      "missing_value": 0,
+      "invalid_value": 0,
+      "ambiguous_key": 0,
+      "out_of_scope": 229
+     }
+    },
+    "dengue-symptoms-after-notification": {
+     "status": "evaluated",
+     "reason_code": null,
+     "total": 22641,
+     "counts": {
+      "match": 22611,
+      "mismatch": 0,
+      "key_not_found": 0,
+      "missing_value": 0,
+      "invalid_value": 0,
+      "ambiguous_key": 0,
+      "out_of_scope": 30
+     }
+    },
+    "enterprise-coordinates-outside-recife": {
+     "status": "evaluated",
+     "reason_code": null,
+     "total": 54877,
+     "counts": {
+      "match": 47567,
+      "mismatch": 0,
+      "key_not_found": 0,
+      "missing_value": 0,
+      "invalid_value": 0,
+      "ambiguous_key": 0,
+      "out_of_scope": 7310
+     }
+    },
+    "licence-issued-before-request": {
+     "status": "evaluated",
+     "reason_code": null,
+     "total": 54877,
+     "counts": {
+      "match": 20377,
+      "mismatch": 16,
+      "key_not_found": 0,
+      "missing_value": 0,
+      "invalid_value": 0,
+      "ambiguous_key": 0,
+      "out_of_scope": 34484
+     }
+    },
+    "licence-validity-before-issue": {
+     "status": "evaluated",
+     "reason_code": null,
+     "total": 54877,
+     "counts": {
+      "match": 20393,
+      "mismatch": 0,
+      "key_not_found": 0,
+      "missing_value": 0,
+      "invalid_value": 0,
+      "ambiguous_key": 0,
+      "out_of_scope": 34484
+     }
+    },
+    "fatal-victims-above-victims": {
+     "status": "evaluated",
+     "reason_code": null,
+     "total": 12016,
+     "counts": {
+      "match": 10842,
+      "mismatch": 55,
+      "key_not_found": 0,
+      "missing_value": 0,
+      "invalid_value": 0,
+      "ambiguous_key": 0,
+      "out_of_scope": 1119
+     }
+    },
+    "no-victim-accident-with-victims": {
+     "status": "evaluated",
+     "reason_code": null,
+     "total": 12016,
+     "counts": {
+      "match": 10897,
+      "mismatch": 0,
+      "key_not_found": 0,
+      "missing_value": 0,
+      "invalid_value": 0,
+      "ambiguous_key": 0,
+      "out_of_scope": 1119
+     }
+    },
+    "weighing-end-before-start": {
+     "status": "evaluated",
+     "reason_code": null,
+     "total": 381128,
+     "counts": {
+      "match": 381128,
+      "mismatch": 0,
+      "key_not_found": 0,
+      "missing_value": 0,
+      "invalid_value": 0,
+      "ambiguous_key": 0,
+      "out_of_scope": 0
+     }
+    },
+    "weighing-net-weight-balance": {
+     "status": "evaluated",
+     "reason_code": null,
+     "total": 381128,
+     "counts": {
+      "match": 381127,
+      "mismatch": 1,
+      "key_not_found": 0,
+      "missing_value": 0,
+      "invalid_value": 0,
+      "ambiguous_key": 0,
+      "out_of_scope": 0
+     }
+    }
+   },
+   "sources": {
+    "dados.recife.pe.gov.br › contratos › Termo Aditivo": "ok",
+    "dados.recife.pe.gov.br › contratos › Contratos": "ok",
+    "dados.recife.pe.gov.br › casos-de-dengue-zika-e-chikungunya › Casos de Dengue 202[245]": "ok",
+    "dados.recife.pe.gov.br › licenciamento-ambiental › Licenciamento Ambiental": "ok",
+    "dados.recife.pe.gov.br › acidentes-de-transito-com-e-sem-vitimas › Acidentes de Trânsito 202[234]": "ok",
+    "dados.recife.pe.gov.br › pesagem-de-coletas-de-residuos › Pesagem de Resíduos - 201[234]": "ok"
+   },
+   "download_speed": {
+    "primary": {
+     "resources": 6,
+     "bytes": 145646101,
+     "seconds": 22.94,
+     "mb_per_s": 6.349
+    },
+    "secondary": {
+     "resources": 0,
+     "bytes": 0,
+     "seconds": 0,
+     "mb_per_s": null
+    },
+    "processing": {
+     "bytes": 145646101,
+     "seconds": 3.0,
+     "mb_per_s": 48.549
+    }
+   },
+   "timings": {
+    "download_s": 25.9,
+    "processing_s": 3.0,
+    "bytes_processed": 145646101,
     "outputs_s": 0.02
    }
   }

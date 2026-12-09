@@ -1,7 +1,7 @@
 {
- "run_id": "47032781127",
+ "run_id": "48371019137",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/47032781127",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/48371019137",
  "id": "contract-end-before-start",
  "rule_version": "0.1.0",
  "origin": "expert",
@@ -30,7 +30,7 @@
  "status": "evaluated",
  "reason_code": null,
  "reason": null,
- "evaluated_at": "2026-12-03T04:07:46+00:00",
+ "evaluated_at": "2026-12-09T18:13:29+00:00",
  "total": 7912,
  "counts": {
   "match": 7899,
