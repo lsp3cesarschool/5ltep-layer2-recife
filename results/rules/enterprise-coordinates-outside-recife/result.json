@@ -1,7 +1,7 @@
 {
- "run_id": "48371019137",
+ "run_id": "49833993849",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/48371019137",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/49833993849",
  "id": "enterprise-coordinates-outside-recife",
  "rule_version": "0.1.0",
  "origin": "expert",
@@ -30,16 +30,16 @@
  "status": "evaluated",
  "reason_code": null,
  "reason": null,
- "evaluated_at": "2026-12-09T18:13:29+00:00",
- "total": 54877,
+ "evaluated_at": "2026-12-16T15:33:10+00:00",
+ "total": 58521,
  "counts": {
-  "match": 47567,
+  "match": 0,
   "mismatch": 0,
   "key_not_found": 0,
   "missing_value": 0,
   "invalid_value": 0,
   "ambiguous_key": 0,
-  "out_of_scope": 7310
+  "out_of_scope": 58521
  },
  "signals": 0,
  "signals_by_outcome": {
@@ -54,16 +54,16 @@
   "recife_licencas": {
    "resource": "dados.recife.pe.gov.br › licenciamento-ambiental › Licenciamento Ambiental",
    "fetch_status": "ok",
-   "sha256": "d1c6340ba3876779c68d66111de7e4536d3827c99a620bb92a463f76f99eb583",
-   "url": "https://dados.recife.pe.gov.br:443/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82/resource/982d6c85-906a-4ea8-90e0-31f55eac63f9/download/licenciamento_ambiental.csv",
-   "file": "licenciamento_ambiental.csv",
+   "sha256": "bdb565da787956815e1e387fabc83c58d0d9b8faf9dd821d41ae1fce81b097fb",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82/resource/982d6c85-906a-4ea8-90e0-31f55eac63f9/download/ambiental.csv",
+   "file": "ambiental.csv",
    "files": null,
    "archive_members": null,
-   "records": 54877,
+   "records": 58521,
    "members": [
     {
-     "name": "licenciamento_ambiental.csv",
-     "records": 54877
+     "name": "ambiental.csv",
+     "records": 58521
     }
    ]
   }

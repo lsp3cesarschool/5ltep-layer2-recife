@@ -1,75 +1,75 @@
 {
  "rule": "licence-validity-before-issue",
  "rule_version": "0.1.1",
- "evaluated_at": "2026-12-09T18:13:29+00:00",
- "run_id": "48371019137",
+ "evaluated_at": "2026-12-16T15:33:10+00:00",
+ "run_id": "49833993849",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/48371019137",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/49833993849",
  "numbering": "registro por arquivo (o publicado, ou cada arquivo dentro do zip); 1 = primeira linha após o cabeçalho",
  "sources": {
   "recife_licencas": {
    "label": "dados.recife.pe.gov.br › licenciamento-ambiental › Licenciamento Ambiental",
-   "file": "licenciamento_ambiental.csv",
+   "file": "ambiental.csv",
    "files": null,
-   "url": "https://dados.recife.pe.gov.br:443/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82/resource/982d6c85-906a-4ea8-90e0-31f55eac63f9/download/licenciamento_ambiental.csv",
+   "url": "https://dados.recife.pe.gov.br:443/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82/resource/982d6c85-906a-4ea8-90e0-31f55eac63f9/download/ambiental.csv",
    "archive_members": null,
-   "sha256": "d1c6340ba3876779c68d66111de7e4536d3827c99a620bb92a463f76f99eb583",
-   "records": 54877
+   "sha256": "bdb565da787956815e1e387fabc83c58d0d9b8faf9dd821d41ae1fce81b097fb",
+   "records": 58521
   }
  },
  "counts": {
-  "match": 20393,
+  "match": 23311,
   "mismatch": 0,
   "key_not_found": 0,
   "missing_value": 0,
   "invalid_value": 0,
   "ambiguous_key": 0,
-  "out_of_scope": 34484
+  "out_of_scope": 35210
  },
- "total": 54877,
+ "total": 58521,
  "records": {},
  "members": [
   {
-   "name": "licenciamento_ambiental.csv",
-   "records": 54877
+   "name": "ambiental.csv",
+   "records": 58521
   }
  ],
  "by_member": {
-  "licenciamento_ambiental.csv": {
-   "match": 20393,
-   "out_of_scope": 34484
+  "ambiental.csv": {
+   "match": 23311,
+   "out_of_scope": 35210
   }
  },
  "by_period": {
   "2018": {
-   "match": 739
+   "match": 737
   },
   "2019": {
-   "match": 1738
+   "match": 1730
   },
   "2020": {
-   "match": 1525
+   "match": 1523
   },
   "2021": {
-   "match": 2006
+   "match": 1991
   },
   "2022": {
-   "match": 2215
+   "match": 2196
   },
   "2023": {
-   "match": 2447
+   "match": 2416
   },
   "2024": {
-   "match": 2918
+   "match": 3441
   },
   "2025": {
-   "match": 3400
+   "match": 4609
   },
   "2026": {
-   "match": 3405
+   "match": 4668
   },
   "unknown": {
-   "out_of_scope": 34484
+   "out_of_scope": 35210
   }
  },
  "timeline": "recife_licencas.data_emissao_licenca"
