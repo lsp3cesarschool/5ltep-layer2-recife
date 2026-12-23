@@ -1,8 +1,8 @@
 {
- "run_id": "49833993849",
+ "run_id": "51323764700",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/49833993849",
- "checked_at": "2026-12-16T15:33:12+00:00",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/51323764700",
+ "checked_at": "2026-12-23T11:44:19+00:00",
  "sources": [
   {
    "portal": "https://dados.recife.pe.gov.br",
@@ -19,7 +19,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 2.48
+    "seconds": 1.12
    },
    "dataset": {
     "title": "Contratos , Aditivos e Apostilamentos",
@@ -45,8 +45,8 @@
     "served_by": "ckan-storage-download.app.emprel.gov.br",
     "bytes": 5984530,
     "sha256": "c879c54a5f5ae297e9d33b693b3447a0fa89255ecba702d0a7f604ab01258550",
-    "seconds": 2.75,
-    "mb_per_s": 2.174
+    "seconds": 3.45,
+    "mb_per_s": 1.736
    },
    "files": [
     {
@@ -73,7 +73,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.25
+    "seconds": 0.28
    },
    "dataset": {
     "title": "Contratos , Aditivos e Apostilamentos",
@@ -99,8 +99,8 @@
     "served_by": "ckan-storage-download.app.emprel.gov.br",
     "bytes": 3675647,
     "sha256": "c129b37e30ed4eebe052bdf5789c7dbbba8ef23e464dbc7545dd4fd907b07a44",
-    "seconds": 0.88,
-    "mb_per_s": 4.191
+    "seconds": 0.9,
+    "mb_per_s": 4.083
    },
    "files": [
     {
@@ -127,7 +127,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.65
+    "seconds": 0.68
    },
    "dataset": {
     "title": "Casos de Dengue, Zika e Chikungunya",
@@ -149,8 +149,8 @@
    "download": {
     "http_status": 200,
     "bytes": 13170277,
-    "seconds": 2.45,
-    "mb_per_s": 5.373,
+    "seconds": 4.17,
+    "mb_per_s": 3.162,
     "sha256": "c4f13306bac360eeea5c41014b8e477b6e56e104633c7e97555ff16e0d65b9cf",
     "sha256_note": "SHA-256 dos SHA-256 de cada arquivo, na ordem dos nomes"
    },
@@ -194,7 +194,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.31
+    "seconds": 0.3
    },
    "dataset": {
     "title": "Licenciamento Ambiental",
@@ -220,8 +220,8 @@
     "served_by": "ckan-storage-download.app.emprel.gov.br",
     "bytes": 35245064,
     "sha256": "bdb565da787956815e1e387fabc83c58d0d9b8faf9dd821d41ae1fce81b097fb",
-    "seconds": 2.68,
-    "mb_per_s": 13.173
+    "seconds": 3.03,
+    "mb_per_s": 11.645
    },
    "files": [
     {
@@ -248,7 +248,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.52
+    "seconds": 0.55
    },
    "dataset": {
     "title": "Chamados de Sinistros (Acidentes) de Trânsito com e sem vitimas 2015 a 2024",
@@ -270,8 +270,8 @@
    "download": {
     "http_status": 200,
     "bytes": 3657092,
-    "seconds": 3.63,
-    "mb_per_s": 1.007,
+    "seconds": 3.43,
+    "mb_per_s": 1.067,
     "sha256": "8c8be0bfbf23f0acb07cc1feef7e604c0823839417f80a3a9b1dd39d87382a79",
     "sha256_note": "SHA-256 dos SHA-256 de cada arquivo, na ordem dos nomes"
    },
@@ -336,8 +336,8 @@
    "download": {
     "http_status": 200,
     "bytes": 82554349,
-    "seconds": 7.81,
-    "mb_per_s": 10.576,
+    "seconds": 7.57,
+    "mb_per_s": 10.911,
     "sha256": "da2caeea7ab9dc71d2fb44144868be8fca37a32dd2db3c1f7c767972f5216095",
     "sha256_note": "SHA-256 dos SHA-256 de cada arquivo, na ordem dos nomes"
    },
