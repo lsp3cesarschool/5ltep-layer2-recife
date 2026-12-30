@@ -1,11 +1,11 @@
 {
- "run_id": "51323764700",
+ "run_id": "52746475336",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/51323764700",
- "started_at": "2026-12-23T11:43:50+00:00",
- "finished_at": "2026-12-23T11:44:19+00:00",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/52746475336",
+ "started_at": "2026-12-30T12:06:42+00:00",
+ "finished_at": "2026-12-30T12:07:11+00:00",
  "engine": {
-  "commit": "3ffeb4bef75a93086cfe10c2e93e5031cd3e052a",
+  "commit": "de09ba7a0ebe3baa6a6ff275443f87787823fc52",
   "uncommitted_changes": false,
   "python": "3.12.16",
   "duckdb": "2.0.1"
@@ -14,9 +14,9 @@
  "download_speed": {
   "primary": {
    "resources": 6,
-   "bytes": 144286959,
-   "seconds": 22.55,
-   "mb_per_s": 6.399
+   "bytes": 144494578,
+   "seconds": 20.9,
+   "mb_per_s": 6.914
   },
   "secondary": {
    "resources": 0,
@@ -25,9 +25,9 @@
    "mb_per_s": null
   },
   "processing": {
-   "bytes": 144286959,
-   "seconds": 2.73,
-   "mb_per_s": 52.852
+   "bytes": 144494578,
+   "seconds": 3.96,
+   "mb_per_s": 36.489
   }
  },
  "rules": [
@@ -133,9 +133,9 @@
    "label": "dados.recife.pe.gov.br › licenciamento-ambiental › Licenciamento Ambiental",
    "status": "ok",
    "resource_id": "982d6c85-906a-4ea8-90e0-31f55eac63f9",
-   "metadata_modified": "2026-12-11T22:00:22.717853",
-   "bytes": 35245064,
-   "sha256": "bdb565da787956815e1e387fabc83c58d0d9b8faf9dd821d41ae1fce81b097fb"
+   "metadata_modified": "2026-12-30T05:18:50.226349",
+   "bytes": 35452683,
+   "sha256": "64788be5b5262797f9801153050e990859250dff4052715c4bb21ba314f879bc"
   },
   {
    "label": "dados.recife.pe.gov.br › acidentes-de-transito-com-e-sem-vitimas › Acidentes de Trânsito 202[234]",

@@ -1,8 +1,8 @@
 {
- "run_id": "51323764700",
+ "run_id": "52746475336",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/51323764700",
- "checked_at": "2026-12-23T11:44:19+00:00",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-recife/actions/runs/52746475336",
+ "checked_at": "2026-12-30T12:07:11+00:00",
  "sources": [
   {
    "portal": "https://dados.recife.pe.gov.br",
@@ -19,7 +19,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 1.12
+    "seconds": 1.72
    },
    "dataset": {
     "title": "Contratos , Aditivos e Apostilamentos",
@@ -45,8 +45,8 @@
     "served_by": "ckan-storage-download.app.emprel.gov.br",
     "bytes": 5984530,
     "sha256": "c879c54a5f5ae297e9d33b693b3447a0fa89255ecba702d0a7f604ab01258550",
-    "seconds": 3.45,
-    "mb_per_s": 1.736
+    "seconds": 3.42,
+    "mb_per_s": 1.751
    },
    "files": [
     {
@@ -73,7 +73,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.28
+    "seconds": 0.29
    },
    "dataset": {
     "title": "Contratos , Aditivos e Apostilamentos",
@@ -99,8 +99,8 @@
     "served_by": "ckan-storage-download.app.emprel.gov.br",
     "bytes": 3675647,
     "sha256": "c129b37e30ed4eebe052bdf5789c7dbbba8ef23e464dbc7545dd4fd907b07a44",
-    "seconds": 0.9,
-    "mb_per_s": 4.083
+    "seconds": 1.08,
+    "mb_per_s": 3.411
    },
    "files": [
     {
@@ -127,7 +127,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.68
+    "seconds": 0.71
    },
    "dataset": {
     "title": "Casos de Dengue, Zika e Chikungunya",
@@ -149,8 +149,8 @@
    "download": {
     "http_status": 200,
     "bytes": 13170277,
-    "seconds": 4.17,
-    "mb_per_s": 3.162,
+    "seconds": 4.14,
+    "mb_per_s": 3.182,
     "sha256": "c4f13306bac360eeea5c41014b8e477b6e56e104633c7e97555ff16e0d65b9cf",
     "sha256_note": "SHA-256 dos SHA-256 de cada arquivo, na ordem dos nomes"
    },
@@ -194,23 +194,23 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.3
+    "seconds": 0.29
    },
    "dataset": {
     "title": "Licenciamento Ambiental",
     "organization": "Secretaria de Desenvolvimento Urbano e Licenciamento - SEDUL",
-    "license": "Open Data Commons Open Database License (ODbL)",
+    "license": "Licença Aberta para Bases de Dados (ODbL) do Open Data Commons",
     "license_id": "odc-odbl",
     "license_url": "http://www.opendefinition.org/licenses/odc-odbl",
-    "metadata_modified": "2026-12-11T22:00:22.703872"
+    "metadata_modified": "2026-12-30T05:18:50.208931"
    },
    "resource": {
     "id": "982d6c85-906a-4ea8-90e0-31f55eac63f9",
     "url": "https://dados.recife.pe.gov.br:443/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82/resource/982d6c85-906a-4ea8-90e0-31f55eac63f9/download/ambiental.csv",
     "name": "Licenciamento Ambiental",
-    "metadata_modified": "2026-12-11T22:00:22.717853",
-    "last_modified": "2026-12-11T22:00:22.661001",
-    "size_declared": 35245064
+    "metadata_modified": "2026-12-30T05:18:50.226349",
+    "last_modified": "2026-12-30T05:18:50.192210",
+    "size_declared": 35452683
    },
    "download": {
     "http_status": 200,
@@ -218,18 +218,18 @@
     "last_modified": null,
     "content_type": "application/octet-stream",
     "served_by": "ckan-storage-download.app.emprel.gov.br",
-    "bytes": 35245064,
-    "sha256": "bdb565da787956815e1e387fabc83c58d0d9b8faf9dd821d41ae1fce81b097fb",
-    "seconds": 3.03,
-    "mb_per_s": 11.645
+    "bytes": 35452683,
+    "sha256": "64788be5b5262797f9801153050e990859250dff4052715c4bb21ba314f879bc",
+    "seconds": 2.46,
+    "mb_per_s": 14.392
    },
    "files": [
     {
      "file": "ambiental.csv",
      "url": "https://dados.recife.pe.gov.br:443/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82/resource/982d6c85-906a-4ea8-90e0-31f55eac63f9/download/ambiental.csv",
      "resource_id": "982d6c85-906a-4ea8-90e0-31f55eac63f9",
-     "bytes": 35245064,
-     "sha256": "bdb565da787956815e1e387fabc83c58d0d9b8faf9dd821d41ae1fce81b097fb"
+     "bytes": 35452683,
+     "sha256": "64788be5b5262797f9801153050e990859250dff4052715c4bb21ba314f879bc"
     }
    ]
   },
@@ -248,7 +248,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.55
+    "seconds": 0.5
    },
    "dataset": {
     "title": "Chamados de Sinistros (Acidentes) de Trânsito com e sem vitimas 2015 a 2024",
@@ -270,8 +270,8 @@
    "download": {
     "http_status": 200,
     "bytes": 3657092,
-    "seconds": 3.43,
-    "mb_per_s": 1.067,
+    "seconds": 2.87,
+    "mb_per_s": 1.274,
     "sha256": "8c8be0bfbf23f0acb07cc1feef7e604c0823839417f80a3a9b1dd39d87382a79",
     "sha256_note": "SHA-256 dos SHA-256 de cada arquivo, na ordem dos nomes"
    },
@@ -336,8 +336,8 @@
    "download": {
     "http_status": 200,
     "bytes": 82554349,
-    "seconds": 7.57,
-    "mb_per_s": 10.911,
+    "seconds": 6.93,
+    "mb_per_s": 11.914,
     "sha256": "da2caeea7ab9dc71d2fb44144868be8fca37a32dd2db3c1f7c767972f5216095",
     "sha256_note": "SHA-256 dos SHA-256 de cada arquivo, na ordem dos nomes"
    },
